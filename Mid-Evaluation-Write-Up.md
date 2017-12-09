@@ -9,9 +9,13 @@ Done Till now :
 Future Work: I wish to implement most of Backtracking Algorithms/problems in this repository.
 
 Until 15th December: 5+ problems/ Algorithms
+
 Until 20th December: 10+ problems/ Algorithms 
+
 Until 25th December: 15+ problems/ Algorithms 
+
 Until 30th December: 20+ problems/ Algorithms 
+
 Until January End :  30+ problems/ Algorithms
 
 Note: Since my Exams are until 15th December 2017, I am unable to contribute in full fledge.

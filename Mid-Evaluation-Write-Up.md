@@ -12,6 +12,8 @@ Until 15th December: 5+ problems/ Algorithms
 
 Until 20th December: 10+ problems/ Algorithms 
 
+`@prateekiiest : please mention which problems you wish to work for 10+/20+ problems`
+
 Until 25th December: 15+ problems/ Algorithms 
 
 Until 30th December: 20+ problems/ Algorithms 
